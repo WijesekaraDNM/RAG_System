@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Personal documents and generated uploads
+backend/docs/**/*.pdf
+backend/docs/**/*.docx
+backend/docs/**/*.png
+backend/docs/**/*.jpg
+backend/docs/**/*.jpeg
+backend/docs/**/*.webp
+backend/docs/**/*.txt
+backend/docs/**/*.md
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local databases and caches
+*.sqlite
+*.sqlite3
+*.db
