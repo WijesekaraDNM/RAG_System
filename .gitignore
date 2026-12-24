@@ -40,3 +40,6 @@ Thumbs.db
 *.sqlite
 *.sqlite3
 *.db
+
+# Proposal and generated PDF documents
+backend/**/*.pdf
